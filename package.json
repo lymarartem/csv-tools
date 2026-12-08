@@ -1,0 +1,10 @@
+{
+  "name": "csv-tools",
+  "version": "0.1.0",
+  "description": "Small CSV parser",
+  "type": "module",
+  "exports": "./src/csv.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
