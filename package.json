@@ -1,0 +1,10 @@
+{
+  "name": "csv-tools",
+  "version": "1.0.0",
+  "description": "Small CSV parser",
+  "main": "src/parse.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
